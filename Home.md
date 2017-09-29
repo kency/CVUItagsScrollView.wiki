@@ -1,4 +1,4 @@
-/*
+'/*
 //Copy and add https://github.com/zekunyan/TTGTagCollectionView  first in your project
 //This is a singleLine ScrollView
 */
@@ -13,3 +13,4 @@ tagsView.tagsDelegate=self;
     [tagsScrollView setTagAtIndex:index selected:!selected];
    NSLog(@"%@",tagObj.name);
 }
+'
